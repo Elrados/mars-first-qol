@@ -1,0 +1,35 @@
+[h1]Mars First QoL[/h1]
+An unofficial quality-of-life mod: speedometer, lights, part settings, design switching, balance display and mirror mode. Not affiliated with or endorsed by Shape Shop.
+
+[b]Download, source code and full manual:[/b] [url=https://github.com/Elrados/mars-first-qol]github.com/Elrados/mars-first-qol[/url]
+
+[h1]Features[/h1]
+[list]
+[*][b]Speedometer[/b] as a part to attach: km/h, mph or m/s, speed, ground speed or climb rate, on/off with T
+[*][b]Three lights[/b]: small headlight, large headlight, floodlight, on/off with L or automatic at night
+[*][b]Settings for every controllable part[/b]: servo limits and speed, motor power, speed limit, grip, suspension, thrust, delays and more
+[*][b]F1[/b]: switch to another saved design while driving
+[*][b]F2[/b]: center of mass, thrust arrows and thrust axis, while driving and in the editor
+[*][b]F3[/b]: mirror mode in the editor, up to three planes at once
+[/list]
+The mod uses the language of the game (11 languages, translated by an AI; corrections are welcome).
+
+[h1]Installation[/h1]
+Back up your saves first. Tested only on Linux with Proton, [b]not yet on Windows[/b]. Feedback is welcome.
+[olist]
+[*]Close the game.
+[*]Download the zip from [url=https://github.com/Elrados/mars-first-qol/releases/latest]the releases page[/url] and unpack it.
+[*]Right-click the game in Steam > Manage > Browse local files.
+[*]Copy [b]version.dll[/b] into that folder, next to Mars First Logistics.exe.
+[*]Linux and Proton only: right-click the game > Properties > General > Launch options:
+[code]WINEDLLOVERRIDES="version=n,b" %command%[/code]
+[/olist]
+To remove the mod, delete version.dll. No game file is changed.
+
+[h1]Good to know[/h1]
+[list]
+[*]Without the mod your saves still load. The new parts are then horns, and saving again without the mod loses the settings.
+[*]Multiplayer is untested.
+[*]After a game update the mod switches itself off if something it needs is missing.
+[/list]
+Problems and ideas: [url=https://github.com/Elrados/mars-first-qol/issues]GitHub issues[/url]

@@ -1,0 +1,19 @@
+LIBRARY version
+EXPORTS
+    GetFileVersionInfoA = stub_0
+    GetFileVersionInfoByHandle = stub_1
+    GetFileVersionInfoExA = stub_2
+    GetFileVersionInfoExW = stub_3
+    GetFileVersionInfoSizeA = stub_4
+    GetFileVersionInfoSizeExA = stub_5
+    GetFileVersionInfoSizeExW = stub_6
+    GetFileVersionInfoSizeW = stub_7
+    GetFileVersionInfoW = stub_8
+    VerFindFileA = stub_9
+    VerFindFileW = stub_10
+    VerInstallFileA = stub_11
+    VerInstallFileW = stub_12
+    VerLanguageNameA = stub_13
+    VerLanguageNameW = stub_14
+    VerQueryValueA = stub_15
+    VerQueryValueW = stub_16

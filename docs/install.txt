@@ -1,0 +1,24 @@
+Mars First QoL - unofficial mod for Mars First Logistics
+https://github.com/Elrados/mars-first-qol
+
+Tested only on Linux with Proton (game build v202610030813), not yet on Windows.
+Back up your saves first.
+
+WINDOWS
+1. Close the game.
+2. Steam: right-click the game > Manage > Browse local files.
+3. Copy version.dll into that folder, next to "Mars First Logistics.exe".
+
+LINUX (PROTON)
+1. Copy version.dll as above, or run ./install.sh
+2. Steam: right-click the game > Properties > General > Launch options:
+   WINEDLLOVERRIDES="version=n,b" %command%
+
+KEYS
+F1 switch design while driving    F2 balance and thrust    F3 mirror mode (editor)
+T speedometer    L lights
+Settings: vehicle editor (V) > Configure controls > click a part > Settings
+
+REMOVE
+Delete version.dll from the game folder, or run ./install.sh uninstall
+Without the mod the new parts become horns. Saving again without it loses the settings.
