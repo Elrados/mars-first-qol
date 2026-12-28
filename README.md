@@ -2,7 +2,7 @@
 
 Unofficial quality-of-life mod for **Mars First Logistics**: a speedometer and working lights to
 attach, detailed settings for every controllable part, switching designs while driving, a balance
-and thrust display, and a mirror mode for the vehicle editor.
+and thrust display, a mirror mode for the vehicle editor, and a switch for the speed limit.
 
 *Deutsche Fassung: [README.de.md](README.de.md)*
 
@@ -54,7 +54,7 @@ Back up your saves first. On Windows they are in
 
 - When the mod is running, F1 opens the design overview while driving, and `MarsFirstQoL.log` appears in the game folder.
 - **Update:** replace `version.dll` while the game is closed.
-- **Remove:** delete `version.dll` (or run `./install.sh uninstall`). No original game file is changed.
+- **Remove:** delete `version.dll` and `MarsFirstQoL.ini` (or run `./install.sh uninstall`). No original game file is changed.
 
 No mod loader is needed. The mod has not been tested together with other mods.
 
@@ -70,6 +70,7 @@ Four new parts in the inventory under *Utilities*, unlocked from the start:
 | Floodlight | 320 | 1.0 | wide beam, short range |
 
 - **Speedometer:** speed, ground speed or climb rate; km/h, mph or m/s; end of scale 20–500; colour, tilt, on at start.
+- While a speedometer is on, the speed is also shown in the bottom left corner, in the style of the fuel gauge. *Show on screen* in the settings of the part switches this off. With several speedometers, the first one that is on counts.
 - **Lights:** toggle, hold or automatically on at night; brightness, range, beam width, colour, tilt.
 - The keys can be changed for each part under *Configure controls*, like for any other part.
 
@@ -97,6 +98,13 @@ selected setting is shown at the bottom of the screen.
 - Undo, copying, vehicle slots and saves keep the values.
 
 ![Settings of a wheel](docs/images/settings.jpg)
+
+## Speed limit
+
+Main menu → *Settings* → *Game* → **Vehicle speed limit**. The game slows vehicles down to 162 km/h
+on the ground (some wheels allow more) and 540 km/h in the air. Without the tick both limits are
+gone; only a safety limit of 3600 km/h remains. It is on by default, applies to all saved games and
+is kept in `MarsFirstQoL.ini` in the game folder. The height limit of the game stays.
 
 ## Switch designs while driving (F1)
 

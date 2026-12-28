@@ -53,5 +53,4 @@ struct View {
     bool project(Vec3 local, Vec2* out) const;
 };
 
-void* confObject();         // the game's global configuration, null while there is none
 bool installCanvas();

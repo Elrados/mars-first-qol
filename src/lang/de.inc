@@ -151,3 +151,6 @@
 {"Ground speed: ignores climbing and falling", "Tempo über Grund: ohne Steigen und Fallen"},
 {"Climb rate: how fast the vehicle rises or falls", "Steigrate: wie schnell das Fahrzeug steigt oder sinkt"},
 {"Speed at which the needle reaches its end stop", "Tempo, bei dem der Zeiger am Anschlag steht"},
+{"Vehicle speed limit", "Tempolimit für Fahrzeuge"},
+{"Show on screen", "Auf dem Bildschirm"},
+{"Also shows the speed in the corner of the screen while driving", "Zeigt das Tempo beim Fahren auch in der Ecke des Bildschirms"},

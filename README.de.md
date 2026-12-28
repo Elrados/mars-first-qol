@@ -2,7 +2,7 @@
 
 Inoffizielle Komfort-Mod für **Mars First Logistics**: Tacho und echte Lichter zum Anbauen,
 ausführliche Einstellungen für alle steuerbaren Teile, Design-Wechsel während der Fahrt, eine Anzeige
-für Schwerpunkt und Schub und ein Spiegel-Modus für den Fahrzeug-Editor.
+für Schwerpunkt und Schub, ein Spiegel-Modus für den Fahrzeug-Editor und ein Schalter für das Tempolimit.
 
 *English version: [README.md](README.md)*
 
@@ -56,7 +56,7 @@ Vorher bitte die Spielstände sichern. Unter Windows liegen sie in
 
 - Läuft die Mod, öffnet F1 während der Fahrt die Design-Übersicht, und im Spielordner liegt `MarsFirstQoL.log`.
 - **Aktualisieren:** `version.dll` bei geschlossenem Spiel ersetzen.
-- **Entfernen:** `version.dll` löschen (oder `./install.sh uninstall`). Originaldateien des Spiels bleiben unverändert.
+- **Entfernen:** `version.dll` und `MarsFirstQoL.ini` löschen (oder `./install.sh uninstall`). Originaldateien des Spiels bleiben unverändert.
 
 Ein Mod-Loader ist nicht nötig. Zusammen mit anderen Mods wurde sie nicht getestet.
 
@@ -72,6 +72,7 @@ Vier neue Teile, im Inventar unter „Hilfsmittel“ und von Anfang an freigesch
 | Flutlicht | 320 | 1,0 | breit und kurz |
 
 - **Tacho:** Geschwindigkeit, Tempo über Grund oder Steigrate; km/h, mph oder m/s; Skalenende 20–500; Farbe, Neigung, zu Beginn an.
+- Ist ein Tacho an, steht das Tempo auch unten links auf dem Bildschirm, im Stil der Treibstoffanzeige. „Auf dem Bildschirm“ in den Einstellungen des Teils schaltet das ab. Bei mehreren Tachos zählt der erste, der an ist.
 - **Lichter:** Umschalten, Halten oder nachts automatisch an; Helligkeit, Reichweite, Kegelbreite, Farbe, Neigung.
 - Die Tasten lassen sich wie bei jedem anderen Teil unter „Steuerung konfigurieren“ ändern.
 
@@ -99,6 +100,13 @@ Bildschirm steht eine kurze Erklärung zur gewählten Einstellung.
 - Rückgängig, Kopieren, Fahrzeug-Slots und Spielstände übernehmen die Werte.
 
 ![Einstellungen eines Rads](docs/images/settings.jpg)
+
+## Tempolimit
+
+Hauptmenü → „Einstellungen“ → „Spiel“ → **Tempolimit für Fahrzeuge**. Das Spiel bremst Fahrzeuge am
+Boden auf 162 km/h (manche Räder erlauben mehr) und in der Luft auf 540 km/h. Ohne Häkchen entfallen
+beide Grenzen; es bleibt nur eine Sicherheitsgrenze von 3600 km/h. Das Limit ist von Haus aus an,
+gilt für alle Spielstände und steht in `MarsFirstQoL.ini` im Spielordner. Die Höhengrenze des Spiels bleibt.
 
 ## Design wechseln während der Fahrt (F1)
 

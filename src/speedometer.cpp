@@ -5,6 +5,7 @@
 #include "speedometer.h"
 #include <initializer_list>
 #include "newparts.h"
+#include "speedhud.h"
 #include "uikit.h"
 
 using namespace unity;
@@ -19,7 +20,8 @@ const float kDigitHeight = 0.38f, kDigitWidth = 0.20f, kDigitStep = 0.275f, kDig
 const float kDialRadius = 0.822f;
 const int kMinus = 10, kBlank = -1;
 
-const float kPerMetre[] = {3.6f, 2.236936f, 1};   // km/h, mph, m/s
+const float kPerMetre[] = {3.6f, 2.236936f, 1};
+const char* const kUnits[] = {"km/h", "mph", "m/s"};
 
 const Color kColors[] = {
     {1.00f, 0.90f, 0.62f, 1}, {0.97f, 0.98f, 1.00f, 1}, {0.55f, 0.80f, 1.00f, 1}, {0.60f, 1.00f, 0.62f, 1}, {1.00f, 0.45f, 0.38f, 1},
@@ -90,6 +92,7 @@ struct Rig {
     int color;
     int digits[3];
     bool shown, seen;
+    int number;
     float refresh;          // time until the digits change again
     void *drawnHead, *drawnNeedle;  // see followDrawn
 };
@@ -182,6 +185,7 @@ void speedometersUpdate(void* game) {
     const float dt = clampf(unscaledDeltaTime(), 0, 0.1f);
     void* vehicle = drivenVehicle(game);
     for (Rig& r : g_rigs) r.seen = false;
+    SpeedReading onScreen = {};         // of the first one that is on
     eachDrivenPart(game, kSpeedometer, 1, [&](void* node, void* part, void* head) {
         void* needle = childNamed(head, "Needle");
         if (!needle) return;
@@ -219,9 +223,11 @@ void speedometersUpdate(void* game) {
         }
         if (state.on && (r->refresh -= dt) <= 0) {
             r->refresh = 0.12f;
-            showNumber(*r, (int)lroundf(state.vel));
+            showNumber(*r, r->number = (int)lroundf(state.vel));
         }
+        if (state.on && !onScreen.unit && get(SM_ON_SCREEN)) onScreen = {r->number, state.level, get(SM_SCALE), kUnits[get(SM_UNIT)]};
     });
+    speedHudUpdate(game, onScreen.unit ? &onScreen : nullptr);
     for (Rig& r : g_rigs) {
         if (!r.part || r.seen) continue;
         if (!alive(arrAt<void*>(handleTarget(r.keep), K_ROOT))) freeRig(r);   // the vehicle is gone

@@ -151,3 +151,6 @@
 {"Ground speed: ignores climbing and falling", "水平速度：上昇と落下を含みません"},
 {"Climb rate: how fast the vehicle rises or falls", "上昇速度：車両が上昇・下降する速さ"},
 {"Speed at which the needle reaches its end stop", "針が端に達する速度"},
+{"Vehicle speed limit", "車両の速度制限"},
+{"Show on screen", "画面に表示"},
+{"Also shows the speed in the corner of the screen while driving", "運転中、画面の隅にも速度を表示します"},

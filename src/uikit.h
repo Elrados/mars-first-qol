@@ -49,4 +49,5 @@ template <typename F> bool bindMethod(F& f, const char* ns, const char* cls, con
     f = (F)methodPtr(ns, cls, name, argc);
     return f != nullptr;
 }
+void* confObject();                             // the game's global configuration, null while there is none
 bool uikitBind();

@@ -7,6 +7,8 @@
 #include <string.h>
 #include <math.h>
 
+// Path of a file next to the library, at most MAX_PATH characters.
+void modFile(char* path, const char* name);
 void logf_(const char* fmt, ...) __attribute__((format(gnu_printf, 1, 2)));
 #define LOG(...) logf_(__VA_ARGS__)
 

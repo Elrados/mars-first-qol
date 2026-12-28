@@ -53,6 +53,7 @@ const Hint kHints[] = {
     {KIND_GAUGE, SM_MEASURE, 1, "Ground speed: ignores climbing and falling"},
     {KIND_GAUGE, SM_MEASURE, 2, "Climb rate: how fast the vehicle rises or falls"},
     {KIND_GAUGE, SM_SCALE, -1, "Speed at which the needle reaches its end stop"},
+    {KIND_GAUGE, SM_ON_SCREEN, -1, "Also shows the speed in the corner of the screen while driving"},
 };
 
 const char* const kGeneral = "Changes apply to this part only and are saved with the vehicle";

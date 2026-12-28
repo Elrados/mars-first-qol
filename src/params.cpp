@@ -112,6 +112,7 @@ const ParamDef kGauge[] = {
     {SM_UNIT, PT_CHOICE, 0, 2, 1, 0, 1, "", "Unit", "km/h|mph|m/s", ALWAYS},
     {SM_SCALE, PT_SLIDER, 20, 500, 20, 200, 1, "", "End of scale", nullptr, ALWAYS},
     {SM_COLOR, PT_CHOICE, 0, 4, 1, 0, 1, "", "Colour", "Warm|White|Blue|Green|Red", ALWAYS},
+    {SM_ON_SCREEN, PT_TOGGLE, 0, 1, 1, 1, 1, "", "Show on screen", nullptr, ALWAYS},
 };
 
 }  // namespace

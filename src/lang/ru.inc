@@ -151,3 +151,6 @@
 {"Ground speed: ignores climbing and falling", "По земле: без учёта подъёма и падения"},
 {"Climb rate: how fast the vehicle rises or falls", "Подъём: как быстро машина поднимается или опускается"},
 {"Speed at which the needle reaches its end stop", "Скорость, при которой стрелка доходит до упора"},
+{"Vehicle speed limit", "Ограничение скорости"},
+{"Show on screen", "Показывать на экране"},
+{"Also shows the speed in the corner of the screen while driving", "Во время езды также показывает скорость в углу экрана"},

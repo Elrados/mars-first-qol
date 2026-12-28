@@ -151,3 +151,6 @@
 {"Ground speed: ignores climbing and falling", "Velocità al suolo: ignora salite e cadute"},
 {"Climb rate: how fast the vehicle rises or falls", "Salita: rapidità con cui il veicolo sale o scende"},
 {"Speed at which the needle reaches its end stop", "Velocità a cui la lancetta arriva a fine corsa"},
+{"Vehicle speed limit", "Limite di velocità dei veicoli"},
+{"Show on screen", "Mostra a schermo"},
+{"Also shows the speed in the corner of the screen while driving", "Mostra la velocità anche nell'angolo dello schermo durante la guida"},

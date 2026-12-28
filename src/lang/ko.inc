@@ -151,3 +151,6 @@
 {"Ground speed: ignores climbing and falling", "지면 속도: 상승과 낙하를 제외합니다"},
 {"Climb rate: how fast the vehicle rises or falls", "상승 속도: 차량이 오르내리는 빠르기"},
 {"Speed at which the needle reaches its end stop", "바늘이 끝에 도달하는 속도"},
+{"Vehicle speed limit", "차량 속도 제한"},
+{"Show on screen", "화면에 표시"},
+{"Also shows the speed in the corner of the screen while driving", "운전 중 화면 구석에도 속도를 표시합니다"},

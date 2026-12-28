@@ -151,3 +151,6 @@
 {"Ground speed: ignores climbing and falling", "Velocidad horizontal: no cuenta subidas ni caídas"},
 {"Climb rate: how fast the vehicle rises or falls", "Ascenso: rapidez con la que el vehículo sube o baja"},
 {"Speed at which the needle reaches its end stop", "Velocidad a la que la aguja llega al tope"},
+{"Vehicle speed limit", "Límite de velocidad"},
+{"Show on screen", "Mostrar en pantalla"},
+{"Also shows the speed in the corner of the screen while driving", "También muestra la velocidad en la esquina de la pantalla al conducir"},

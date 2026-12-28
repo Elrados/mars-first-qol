@@ -151,3 +151,6 @@
 {"Ground speed: ignores climbing and falling", "Grondsnelheid: zonder stijgen en vallen"},
 {"Climb rate: how fast the vehicle rises or falls", "Stijgsnelheid: hoe snel het voertuig stijgt of daalt"},
 {"Speed at which the needle reaches its end stop", "Snelheid waarbij de naald zijn eindstand bereikt"},
+{"Vehicle speed limit", "Snelheidslimiet voertuigen"},
+{"Show on screen", "Op het scherm tonen"},
+{"Also shows the speed in the corner of the screen while driving", "Toont de snelheid tijdens het rijden ook in de hoek van het scherm"},

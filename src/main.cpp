@@ -11,6 +11,8 @@
 #include "balance.h"
 #include "canvas.h"
 #include "mirror.h"
+#include "speedhud.h"
+#include "speedlimit.h"
 #include "unity.h"
 #ifdef DEBUG_SERVER
 void debugStart();
@@ -19,6 +21,11 @@ void debugStart();
 // --- logging ------------------------------------------------------------------------------------
 
 static char g_logPath[MAX_PATH];
+
+void modFile(char* path, const char* name) {
+    const char* slash = strrchr(g_logPath, '\\');
+    snprintf(path, MAX_PATH, "%.*s%s", slash ? (int)(slash - g_logPath) + 1 : 0, g_logPath, name);
+}
 
 void logf_(const char* fmt, ...) {
     FILE* f = fopen(g_logPath, "a");
@@ -65,7 +72,8 @@ static void startMod() {
     }
     installSerializationHooks();
     installBehaviourHooks();
-    bool uiOk = installUiHooks() && installSwitcherHooks() && installNewParts() && installCanvas() && installBalance() && installMirror();
+    bool uiOk = installUiHooks() && installSwitcherHooks() && installNewParts() && installCanvas() && installBalance() && installMirror() &&
+                installSpeedHud() && installSpeedLimit();
     if (g_missing || !uiOk) {
         LOG("This game version is not supported (%d missing functions). The mod stays off.", g_missing);
         return;

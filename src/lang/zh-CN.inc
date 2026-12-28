@@ -151,3 +151,6 @@
 {"Ground speed: ignores climbing and falling", "地面速度：不计上升和下落"},
 {"Climb rate: how fast the vehicle rises or falls", "爬升率：载具上升或下降的快慢"},
 {"Speed at which the needle reaches its end stop", "指针到达尽头时的速度"},
+{"Vehicle speed limit", "载具速度限制"},
+{"Show on screen", "在屏幕上显示"},
+{"Also shows the speed in the corner of the screen while driving", "驾驶时也在屏幕角落显示速度"},

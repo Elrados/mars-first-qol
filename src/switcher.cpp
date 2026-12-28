@@ -4,6 +4,7 @@
 #include "balance.h"
 #include "newparts.h"
 #include "mirror.h"
+#include "speedlimit.h"
 #include "switcher.h"
 #include "hook.h"
 #include "node.h"
@@ -359,6 +360,7 @@ void h_GameUpdate(void* game, void* mi) {
     newPartsUpdate(game);
     balanceUpdate(game);
     mirrorUpdate(game);
+    speedLimitUpdate(game);
 }
 
 bool (*o_TutorialPrompt)(void*, void*, void*, void*, void*, void*, void*, void*, bool*, void*);

@@ -28,7 +28,7 @@ enum { OUT_NORMAL, OUT_TOGGLE, OUT_PULSE, OUT_BLINK };
 
 enum { LT_ACTIVATION, LT_START_ON, LT_TILT, LT_BRIGHTNESS, LT_RANGE, LT_WIDTH, LT_COLOR };  // lamps
 enum { LIGHT_TOGGLE, LIGHT_HOLD, LIGHT_AUTO };
-enum { SM_START_ON, SM_TILT, SM_UNIT, SM_SCALE, SM_MEASURE, SM_COLOR };  // speedometer
+enum { SM_START_ON, SM_TILT, SM_UNIT, SM_SCALE, SM_MEASURE, SM_COLOR, SM_ON_SCREEN };  // speedometer
 enum { MEASURE_SPEED, MEASURE_GROUND, MEASURE_CLIMB };
 const int kPartMark = kMaxParams - 1;  // only in saved data: this horn is really new part number (value - 1)
 

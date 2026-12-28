@@ -28,6 +28,8 @@
     X(GAME_TIME, "Game", "dayNightCycle") \
     X(GAME_PROMPT, "Game", "inputPrompt") \
     X(GAME_MODAL, "Game", "modalMessage") \
+    X(GAME_FUEL_GAUGE, "Game", "fuelGauge") \
+    X(GAME_MENU, "Game", "mainMenu") \
     X(GAME_STATE, "Game", "state") \
     X(GAME_NEXT_STATE, "Game", "nextState") \
     X(TIME_OF_DAY, "DayNightCycle", "dayTime") \
@@ -38,6 +40,9 @@
     X(VEH_EXCLUSIVE_INPUT, "Vehicle", "exclusiveInputPart") \
     X(VEH_MASTER, "Vehicle", "masterGO") \
     X(VEH_ROOT, "Vehicle", "root") \
+    X(VEH_SPEED, "Vehicle", "vehicleSpeed") \
+    X(VEH_SPEED_CAP, "Vehicle", "speedCap") \
+    X(VEH_MAX_SPEED, "Vehicle", "maxSpeed") \
     X(VEH_INTERPOLATE, "Vehicle", "interpolateRootBehaviour") \
     X(VEH_MOVABLES, "Vehicle", "movableParts") \
     X(VEH_ROCKETS, "Vehicle", "rockets") \
@@ -80,6 +85,16 @@
     X(MODAL_ACTIVE, "ModalMessage", "active") \
     X(MODAL_MANUAL, "ModalMessage", "manualActive") \
     X(PROMPT_SET_CONTROLS, "InputPrompt", "editorSetControls") \
+    X(PROMPT_GO, "InputPrompt", "go") \
+    X(GAUGE_GO, "FuelGauge", "fuelGaugeGO") \
+    X(ANCHOR_VERTICAL, "Anchor", "verticalSnap") \
+    X(ANCHOR_HORIZONTAL, "Anchor", "horizontalSnap") \
+    X(ANCHOR_MARGIN_Y, "Anchor", "verticalBuffer") \
+    X(ANCHOR_MARGIN_X, "Anchor", "horizontalBuffer") \
+    X(ANCHOR_DIRTY, "Anchor", "dirty") \
+    X(MENU_TABS, "MainMenu", "settingsTabContents") \
+    X(MENU_FUEL_TICK, "MainMenu", "rocketsUseFuelTickbox") \
+    X(MENU_LAST_TICK, "MainMenu", "allStructuresUnlockedTickbox") \
     X(CONTROL_FROZEN, "Control", "inputFrozen") \
     X(SLIDER_VALUE, "UISlider", "value") \
     X(SLIDER_DRAGGING, "UISlider", "isDragging") \
@@ -97,6 +112,7 @@
     X(CONF_MAX_ANGLE, "Conf", "maxTurnAngle") \
     X(CONF_MIN_TURN_SPEED, "Conf", "minTurnSpeed") \
     X(CONF_MAX_TURN_SPEED, "Conf", "maxTurnSpeed") \
+    X(CONF_MAX_AIR_SPEED, "Conf", "maxAirSpeed") \
     X(INTERP_POS, "InterpolateBehaviour", "interpolatedPos") \
     X(INTERP_ROT, "InterpolateBehaviour", "interpolatedRot") \
     X(PARCELS_LIST, "Parcels", "parcels") \

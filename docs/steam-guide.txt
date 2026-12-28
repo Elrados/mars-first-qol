@@ -1,16 +1,17 @@
 [h1]Mars First QoL[/h1]
-An unofficial quality-of-life mod: speedometer, lights, part settings, design switching, balance display and mirror mode. Not affiliated with or endorsed by Shape Shop.
+An unofficial quality-of-life mod: speedometer, lights, part settings, design switching, balance display, mirror mode and a switch for the speed limit. Not affiliated with or endorsed by Shape Shop.
 
 [b]Download, source code and full manual:[/b] [url=https://github.com/Elrados/mars-first-qol]github.com/Elrados/mars-first-qol[/url]
 
 [h1]Features[/h1]
 [list]
-[*][b]Speedometer[/b] as a part to attach: km/h, mph or m/s, speed, ground speed or climb rate, on/off with T
+[*][b]Speedometer[/b] as a part to attach: km/h, mph or m/s, speed, ground speed or climb rate, on/off with T; also shown in the corner of the screen, in the style of the fuel gauge
 [*][b]Three lights[/b]: small headlight, large headlight, floodlight, on/off with L or automatic at night
 [*][b]Settings for every controllable part[/b]: servo limits and speed, motor power, speed limit, grip, suspension, thrust, delays and more
 [*][b]F1[/b]: switch to another saved design while driving
 [*][b]F2[/b]: center of mass, thrust arrows and thrust axis, while driving and in the editor
 [*][b]F3[/b]: mirror mode in the editor, up to three planes at once
+[*][b]Speed limit[/b]: can be switched off under Settings > Game
 [/list]
 The mod uses the language of the game (11 languages, translated by an AI; corrections are welcome).
 
@@ -24,7 +25,7 @@ Back up your saves first. Tested only on Linux with Proton, [b]not yet on Window
 [*]Linux and Proton only: right-click the game > Properties > General > Launch options:
 [code]WINEDLLOVERRIDES="version=n,b" %command%[/code]
 [/olist]
-To remove the mod, delete version.dll. No game file is changed.
+To remove the mod, delete version.dll and MarsFirstQoL.ini. No game file is changed.
 
 [h1]Good to know[/h1]
 [list]

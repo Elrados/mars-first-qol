@@ -29,7 +29,7 @@ if pgrep -f "[M]ars First Logistics\.exe" > /dev/null; then
 fi
 
 if [ "$1" = uninstall ]; then
-    rm -f "$GAME_DIR/version.dll" "$GAME_DIR/MarsFirstQoL.log"
+    rm -f "$GAME_DIR/version.dll" "$GAME_DIR/MarsFirstQoL.log" "$GAME_DIR/MarsFirstQoL.ini"
     echo "Mars First QoL removed. You can also delete the launch option in Steam."
     exit 0
 fi

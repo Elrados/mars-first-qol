@@ -76,6 +76,7 @@
     X(float, rb_mass, "UnityEngine.Rigidbody::get_mass()", (void* b)) \
     X(void, rb_centre, "UnityEngine.Rigidbody::get_worldCenterOfMass_Injected(UnityEngine.Vector3&)", (void* b, Vec3*)) \
     X(bool, rb_kinematic, "UnityEngine.Rigidbody::get_isKinematic()", (void* b)) \
+    X(void, body_setMaxSpeed, "UnityEngine.ArticulationBody::set_maxLinearVelocity(System.Single)", (void* b, float v)) \
     X(void*, joint_body, "UnityEngine.Joint::get_connectedBody()", (void* j)) \
     X(void, phys_gravity, "UnityEngine.Physics::get_gravity_Injected(UnityEngine.Vector3&)", (Vec3*)) \
     X(void, phys_sync, "UnityEngine.Physics::SyncTransforms()", ()) \

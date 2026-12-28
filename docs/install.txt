@@ -18,7 +18,8 @@ KEYS
 F1 switch design while driving    F2 balance and thrust    F3 mirror mode (editor)
 T speedometer    L lights
 Settings: vehicle editor (V) > Configure controls > click a part > Settings
+Speed limit on/off: main menu > Settings > Game
 
 REMOVE
-Delete version.dll from the game folder, or run ./install.sh uninstall
+Delete version.dll and MarsFirstQoL.ini from the game folder, or run ./install.sh uninstall
 Without the mod the new parts become horns. Saving again without it loses the settings.
